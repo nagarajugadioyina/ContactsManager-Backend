@@ -1,5 +1,6 @@
 package com.example.controller;
 import com.example.repository.ContactRepo;
+
 import com.example.entity.Contact;
 
 import jakarta.validation.Valid;
@@ -12,6 +13,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/contacts")
+@CrossOrigin(origins="https://contactsmanager-frontend.vercel.app")
 public class ContactController {
 
     private final ContactRepo repository;
